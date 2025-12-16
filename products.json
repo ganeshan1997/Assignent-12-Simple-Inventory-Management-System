@@ -1,0 +1,65 @@
+[
+  {
+    "productId": 1,
+    "productName": "Veg Rolls",
+    "description": "Prefereed by Both Vegetrains and Non Vegetrains",
+    "Stock": true
+  },
+  {
+    "productId": 2,
+    "productName": "Chicken Manchuria",
+    "description": "Preferred by Non Vegetarians",
+    "Stock": true
+  },
+  {
+    "productId": 4,
+    "productName": "Paneer Tikka",
+    "description": "North Indian Starter",
+    "Stock": true
+  },
+  {
+    "productId": 5,
+    "productName": "Fried Rice",
+    "description": "Popular Chinese Dish",
+    "Stock": true
+  },
+  {
+    "productId": 6,
+    "productName": "Burger",
+    "description": "Fast Food Item",
+    "Stock": false
+  },
+  {
+    "productId": 7,
+    "productName": "Pizza",
+    "description": "Italian Dish",
+    "Stock": true
+  },
+  {
+    "productId": 8,
+    "productName": "Sandwich",
+    "description": "Light Snack",
+    "Stock": true
+  },
+  {
+    "productId": 9,
+    "productName": "French Fries",
+    "description": "Crispy Snack",
+    "Stock": true
+  },
+  {
+    "productId": 10,
+    "productName": "Ice Cream",
+    "description": "Dessert Item",
+    "Stock": false
+  },
+  {
+    "productId": 12,
+    "productName": "Cutlet",
+    "description": "Tea Time Snack",
+    "Stock": true
+  },
+  {
+    "description": "Tea Time Snacks"
+  }
+]
